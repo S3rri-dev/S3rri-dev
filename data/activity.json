@@ -2,16 +2,11 @@
   "account": "S3rri-dev",
   "source": "https://github.com/users/S3rri-dev/contributions",
   "visibility": "anonymous-public-calendar",
-  "through": "2026-12-01",
-  "fetched_at": "2026-12-01T08:55:46+00:00",
+  "through": "2026-12-02",
+  "fetched_at": "2026-12-02T08:56:51+00:00",
   "total": 27,
   "active_days": 3,
   "days": [
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-03",
       "count": 0,
@@ -1829,6 +1824,11 @@
     },
     {
       "date": "2026-12-01",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-02",
       "count": 0,
       "level": 0
     }
