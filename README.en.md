@@ -25,7 +25,7 @@ I build applications around practical problems. My interests connect **software 
 <tr>
 <td colspan="2" valign="top">
 
-<a href="https://github.com/S3rri-dev/acuarios#readme"><img src="assets/proyecto-acuarios.webp" alt="Acuarios. Illustration of a planted aquarium with a red betta" width="100%"></a>
+<a href="https://github.com/LuisSerranoC/acuarios#readme"><img src="assets/proyecto-acuarios.webp" alt="Acuarios. Illustration of a planted aquarium with a red betta" width="100%"></a>
 
 ### 01 · Acuarios
 
@@ -33,14 +33,14 @@ I build applications around practical problems. My interests connect **software 
 
 A log of the 28 L shrimp tank and the 38 L BLAU aquarium, with photos, equipment, maintenance and water readings. The next step is to measure temperature and other water parameters in both tanks with one LPC1768 board.
 
-**[Read the aquarium log](https://github.com/S3rri-dev/acuarios#readme)** · [Shrimp tank](https://github.com/S3rri-dev/acuarios/blob/main/gambario.md) · [Beto](https://github.com/S3rri-dev/acuarios/blob/main/beto.md)
+**[Read the aquarium log](https://github.com/LuisSerranoC/acuarios#readme)** · [Shrimp tank](https://github.com/LuisSerranoC/acuarios/blob/main/gambario.md) · [Beto](https://github.com/LuisSerranoC/acuarios/blob/main/beto.md)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/S3rri-dev/nodal"><img src="https://raw.githubusercontent.com/S3rri-dev/nodal/main/docs/images/today-dark.jpg" alt="Nodal academic dashboard with fictional demo data" width="100%"></a>
+<a href="https://github.com/LuisSerranoC/nodal"><img src="https://raw.githubusercontent.com/LuisSerranoC/nodal/main/docs/images/today-dark.jpg" alt="Nodal academic dashboard with fictional demo data" width="100%"></a>
 
 ### 02 · Nodal
 
@@ -52,12 +52,12 @@ Calendar, tasks, study time and grades. Update plans while preserving user progr
 
 `Swift` `AppKit` `WebKit` `SQLite` `XML/XSD`
 
-**[Technical case study](proyectos/nodal.md#english)** · [Source](https://github.com/S3rri-dev/nodal) · [Download](https://github.com/S3rri-dev/nodal/releases/latest)
+**[Technical case study](proyectos/nodal.md#english)** · [Source](https://github.com/LuisSerranoC/nodal) · [Download](https://github.com/LuisSerranoC/nodal/releases/latest)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/S3rri-dev/caudal"><img src="https://raw.githubusercontent.com/S3rri-dev/caudal/main/docs/images/overview-dark.jpg" alt="Caudal finance dashboard with fictional demo data" width="100%"></a>
+<a href="https://github.com/LuisSerranoC/caudal"><img src="https://raw.githubusercontent.com/LuisSerranoC/caudal/main/docs/images/overview-dark.jpg" alt="Caudal finance dashboard with fictional demo data" width="100%"></a>
 
 ### 03 · Caudal
 
@@ -69,14 +69,14 @@ Manual income, budgets, savings and debt. SQLite backups and CSV export.
 
 `Swift` `AppKit` `WebKit` `SQLite` `CSV`
 
-**[Technical case study](proyectos/caudal.md#english)** · [Source](https://github.com/S3rri-dev/caudal) · [Download](https://github.com/S3rri-dev/caudal/releases/latest)
+**[Technical case study](proyectos/caudal.md#english)** · [Source](https://github.com/LuisSerranoC/caudal) · [Download](https://github.com/LuisSerranoC/caudal/releases/latest)
 
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
 
-<a href="https://github.com/S3rri-dev/umbral"><img src="https://raw.githubusercontent.com/S3rri-dev/umbral/v1.0.0/docs/images/welcome.png" alt="Umbral onboarding rendered from its SwiftUI interface" width="410" align="left"></a>
+<a href="https://github.com/LuisSerranoC/umbral"><img src="https://raw.githubusercontent.com/LuisSerranoC/umbral/v1.0.0/docs/images/welcome.png" alt="Umbral onboarding rendered from its SwiftUI interface" width="410" align="left"></a>
 
 ### 04 · Umbral
 
@@ -88,7 +88,7 @@ Guided setup, search and quick access from the menu bar.
 
 `SwiftUI` `AppKit` `SwiftPM` `Apple Silicon`
 
-**[Technical case study](proyectos/umbral.md#english)** · [Source](https://github.com/S3rri-dev/umbral) · [Download](https://github.com/S3rri-dev/umbral/releases/latest)
+**[Technical case study](proyectos/umbral.md#english)** · [Source](https://github.com/LuisSerranoC/umbral) · [Download](https://github.com/LuisSerranoC/umbral/releases/latest)
 
 </td>
 </tr>
@@ -98,10 +98,10 @@ Nodal and Caudal screenshots use fictional data. The application repositories do
 
 ## What you can inspect
 
-- **Domain design.** Explicit rules and states, validated in the store. [Nodal imports](https://github.com/S3rri-dev/nodal/blob/main/Sources/Import.swift).
-- **Integration.** A WebKit interface connected to Swift and system SQLite. [Nodal architecture](https://github.com/S3rri-dev/nodal/blob/main/docs/ARCHITECTURE.md).
-- **macOS integration.** Shared category selection between the quick panel and the SwiftUI window. [Umbral panel](https://github.com/S3rri-dev/umbral/blob/v1.0.0/Sources/MacUtilities/QuickPanel.swift).
-- **Verification.** Reproducible checks, recorded results and known limitations. [Caudal tests](https://github.com/S3rri-dev/caudal/blob/main/tests/main.swift).
+- **Domain design.** Explicit rules and states, validated in the store. [Nodal imports](https://github.com/LuisSerranoC/nodal/blob/main/Sources/Import.swift).
+- **Integration.** A WebKit interface connected to Swift and system SQLite. [Nodal architecture](https://github.com/LuisSerranoC/nodal/blob/main/docs/ARCHITECTURE.md).
+- **macOS integration.** Shared category selection between the quick panel and the SwiftUI window. [Umbral panel](https://github.com/LuisSerranoC/umbral/blob/v1.0.0/Sources/MacUtilities/QuickPanel.swift).
+- **Verification.** Reproducible checks, recorded results and known limitations. [Caudal tests](https://github.com/LuisSerranoC/caudal/blob/main/tests/main.swift).
 
 These are personal projects developed with AI assistance. Source, design decisions and verification are open to review; CI status is available in each repository.
 
@@ -128,7 +128,7 @@ This experience informs my interest in integration, communications and systems t
   <img src="assets/activity.en.svg" width="100%" alt="Public GitHub contributions over 365 days. Dated snapshot; daily refresh. The accessible totals and per-day counts are also in data/activity.json.">
 </picture>
 
-[Public calendar](https://github.com/S3rri-dev?tab=overview) · [Accessible data and source](docs/ACTIVITY.md#english). Contributions describe activity, not hours worked or code quality.
+[Public calendar](https://github.com/LuisSerranoC?tab=overview) · [Accessible data and source](docs/ACTIVITY.md#english). Contributions describe activity, not hours worked or code quality.
 
 ## Get in touch
 

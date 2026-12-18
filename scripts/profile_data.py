@@ -10,7 +10,7 @@ import urllib.request
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
-ACCOUNT = "S3rri-dev"
+ACCOUNT = "LuisSerranoC"
 SOURCE = f"https://github.com/users/{ACCOUNT}/contributions"
 
 
