@@ -1,10 +1,10 @@
 {
-  "account": "LuisSerranoC",
-  "source": "https://github.com/users/LuisSerranoC/contributions",
+  "account": "S3rri-dev",
+  "source": "https://github.com/users/S3rri-dev/contributions",
   "visibility": "anonymous-public-calendar",
   "through": "2026-12-18",
-  "fetched_at": "2026-12-18T14:09:54+00:00",
-  "total": 34,
+  "fetched_at": "2026-12-18T13:03:17+00:00",
+  "total": 31,
   "active_days": 4,
   "days": [
     {
@@ -1635,7 +1635,7 @@
     {
       "date": "2026-11-09",
       "count": 3,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2026-11-10",
@@ -1829,7 +1829,7 @@
     },
     {
       "date": "2026-12-18",
-      "count": 7,
+      "count": 4,
       "level": 4
     }
   ]

@@ -33,9 +33,9 @@ El perfil sin autenticación respondió HTTP 200 y contenía el enlace de Instag
 
 ## Aplicaciones enlazadas
 
-Nodal: 135 comprobaciones Swift y 50 JavaScript, compilación y auditoría de fuentes/bundle correctas. [Informe](https://github.com/LuisSerranoC/nodal/blob/main/docs/VERIFICATION.md).
+Nodal: 135 comprobaciones Swift y 50 JavaScript, compilación y auditoría de fuentes/bundle correctas. [Informe](https://github.com/S3rri-dev/nodal/blob/main/docs/VERIFICATION.md).
 
-Caudal: 52 comprobaciones de datos, 64 de WebKit real, 11 de aislamiento, compilación y auditoría de fuentes/bundle correctas. [Informe](https://github.com/LuisSerranoC/caudal/blob/main/docs/VERIFICACION.md).
+Caudal: 52 comprobaciones de datos, 64 de WebKit real, 11 de aislamiento, compilación y auditoría de fuentes/bundle correctas. [Informe](https://github.com/S3rri-dev/caudal/blob/main/docs/VERIFICACION.md).
 
 Las ejecuciones remotas revisadas (Nodal 41837435429 y Caudal 41842987922) terminaron con resultado global failure y trabajos cancelled sin ejecutar pasos. Las anotaciones de GitHub informan de falta de adquisición y restricciones de capacidad para ejecutores macOS ARM64. La portada enlaza las evidencias de cada proyecto y no anuncia esas CI como superadas.
 
@@ -59,7 +59,7 @@ Comprobaciones realizadas:
 - GitHub real, 390 px: documento y scrollWidth de 390; tablas de 308 px sin desbordamiento. Las imágenes de portada y calendario eligen las variantes móviles y cargan correctamente. También se comprueba la presentación inglesa.
 - Inicio y final de la animación observados en navegador. Las variantes estáticas se representan correctamente; GitHub conserva los source/media para movimiento reducido. No se modifican preferencias del sistema ni se declara una prueba con la preferencia del sistema activada.
 - Contraste sobre negro: marfil 19:1, dorado 8,55:1, texto secundario 10,56:1 y celda activa roja 4,07:1. La actividad también tiene totales y tabla textual accesibles en docs/ACTIVITY.md. Es una revisión limitada, no una auditoría completa WCAG.
-- Primera ejecución de [actualización automática](https://github.com/LuisSerranoC/LuisSerranoC/actions/runs/41884194589): success, todos los pasos ejecutados. El bot publica adcd7a0 con captura de las 19:08 Europe/Madrid. No se atribuyen al titular los commits automáticos.
+- Primera ejecución de [actualización automática](https://github.com/S3rri-dev/S3rri-dev/actions/runs/41884194589): success, todos los pasos ejecutados. El bot publica adcd7a0 con captura de las 19:08 Europe/Madrid. No se atribuyen al titular los commits automáticos.
 
 El workflow se programa diariamente a las 06:23 UTC; GitHub puede retrasarlo. Consulta solo el calendario anónimo público, sin tokens. Valida antes de guardar y no publica si cualquier comprobación falla. En ese caso se conserva la última captura válida, con su fecha visible. La fecha y los recuentos vigentes se consultan en [Actividad](ACTIVITY.md), sin duplicarlos aquí como un dato permanente.
 
