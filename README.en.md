@@ -23,11 +23,26 @@ I build applications around practical problems. My interests connect **software 
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+<a href="https://github.com/S3rri-dev/acuarios#readme"><img src="assets/proyecto-acuarios.webp" alt="Acuarios. Illustration of a planted aquarium with a red betta" width="100%"></a>
+
+### 01 · Acuarios
+
+**Two planted aquariums and a planned monitoring station.**
+
+A log of the 28 L shrimp tank and the 38 L BLAU aquarium, with photos, equipment, maintenance and water readings. The next step is to measure temperature and other water parameters in both tanks with one LPC1768 board.
+
+**[Read the aquarium log](https://github.com/S3rri-dev/acuarios#readme)** · [Shrimp tank](https://github.com/S3rri-dev/acuarios/blob/main/gambario.md) · [Beto](https://github.com/S3rri-dev/acuarios/blob/main/beto.md)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/S3rri-dev/nodal"><img src="https://raw.githubusercontent.com/S3rri-dev/nodal/main/docs/images/today-dark.jpg" alt="Nodal academic dashboard with fictional demo data" width="100%"></a>
 
-### 01 · Nodal
+### 02 · Nodal
 
 **A local academic organiser for Mac.**
 
@@ -44,7 +59,7 @@ Calendar, tasks, study time and grades. Update plans while preserving user progr
 
 <a href="https://github.com/S3rri-dev/caudal"><img src="https://raw.githubusercontent.com/S3rri-dev/caudal/main/docs/images/overview-dark.jpg" alt="Caudal finance dashboard with fictional demo data" width="100%"></a>
 
-### 02 · Caudal
+### 03 · Caudal
 
 **Local personal finance for Mac.**
 
@@ -63,7 +78,7 @@ Manual income, budgets, savings and debt. SQLite backups and CSV export.
 
 <a href="https://github.com/S3rri-dev/umbral"><img src="https://raw.githubusercontent.com/S3rri-dev/umbral/v1.0.0/docs/images/welcome.png" alt="Umbral onboarding rendered from its SwiftUI interface" width="410" align="left"></a>
 
-### 03 · Umbral
+### 04 · Umbral
 
 **A native utility catalogue for Mac.**
 
@@ -79,7 +94,7 @@ Guided setup, search and quick access from the menu bar.
 </tr>
 </table>
 
-Nodal and Caudal screenshots use fictional data. Each repository documents installation, signing and verification for its published release.
+Nodal and Caudal screenshots use fictional data. The application repositories document installation, signing and verification for their published releases.
 
 ## What you can inspect
 

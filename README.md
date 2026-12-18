@@ -23,11 +23,26 @@ Construyo aplicaciones para resolver problemas concretos. Me interesa conectar *
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+<a href="https://github.com/S3rri-dev/acuarios#readme"><img src="assets/proyecto-acuarios.webp" alt="Acuarios. Ilustración de un acuario plantado con un betta rojo" width="100%"></a>
+
+### 01 · Acuarios
+
+**Dos acuarios plantados y una futura estación de medición.**
+
+Bitácora del gambario de 28 L y del BLAU de 38 L, con fotos, equipo, mantenimiento y lecturas del agua. El siguiente paso es medir la temperatura y otros parámetros de las dos urnas con una sola placa LPC1768.
+
+**[Ver la bitácora](https://github.com/S3rri-dev/acuarios#readme)** · [Gambario](https://github.com/S3rri-dev/acuarios/blob/main/gambario.md) · [Beto](https://github.com/S3rri-dev/acuarios/blob/main/beto.md)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/S3rri-dev/nodal"><img src="https://raw.githubusercontent.com/S3rri-dev/nodal/main/docs/images/today-dark.jpg" alt="Nodal: agenda académica en modo oscuro con datos ficticios" width="100%"></a>
 
-### 01 · Nodal
+### 02 · Nodal
 
 **Organización académica local para Mac.**
 
@@ -44,7 +59,7 @@ Calendario, tareas, estudio y notas. Actualización de planes sin perder el prog
 
 <a href="https://github.com/S3rri-dev/caudal"><img src="https://raw.githubusercontent.com/S3rri-dev/caudal/main/docs/images/overview-dark.jpg" alt="Caudal: resumen financiero en modo oscuro con datos ficticios" width="100%"></a>
 
-### 02 · Caudal
+### 03 · Caudal
 
 **Finanzas personales locales para Mac.**
 
@@ -63,7 +78,7 @@ Registro manual de ingresos, presupuestos, ahorro y deudas. Copias SQLite y expo
 
 <a href="https://github.com/S3rri-dev/umbral"><img src="https://raw.githubusercontent.com/S3rri-dev/umbral/v1.0.0/docs/images/welcome.png" alt="Bienvenida de Umbral renderizada desde su interfaz SwiftUI" width="410" align="left"></a>
 
-### 03 · Umbral
+### 04 · Umbral
 
 **Catálogo nativo de utilidades para Mac.**
 
@@ -79,7 +94,7 @@ Bienvenida guiada, búsqueda y acceso rápido desde la barra de menús.
 </tr>
 </table>
 
-Las capturas de Nodal y Caudal usan datos ficticios. Cada repositorio documenta la instalación, la firma y las comprobaciones de su versión publicada.
+Las capturas de Nodal y Caudal usan datos ficticios. Los repositorios de las aplicaciones documentan la instalación, la firma y las comprobaciones de sus versiones publicadas.
 
 ## Qué puedes revisar
 
